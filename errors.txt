@@ -1,0 +1,9 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 377: unterminated string literal
+    You see all the posters within the room."
+
+Ren'Py Version: Ren'Py 8.4.1.25072401
+Sun Sep 28 19:54:20 2025
